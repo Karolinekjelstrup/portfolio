@@ -89,8 +89,9 @@ h1 {
   align-items: center;
   aspect-ratio: 1;
   border-radius: 50%;
-  background-color: var(--lightblue);
   text-decoration: none;
+  font-size: 40px;
+  flex-direction: column;
 }
 
 .web {
@@ -127,6 +128,36 @@ h1 {
 .content a {
   background-color: var(--bordeaux);
   color: var(--lightpink);
+}
+
+.grid_1-1 span {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  font-size: 20px;
+}
+
+.web span {
+  background-color: var(--bordeaux);
+  color: var(--lightblue);
+}
+
+.ux span {
+  background-color: var(--orange);
+  color: var(--wine);
+}
+
+.ui span {
+  background-color: var(--lightgreen);
+  color: var(--olive);
+}
+
+.content span {
+  background-color: var(--lightpink);
+  color: var(--bordeaux);
 }
 
 /* ===== PROJECTS ===== */
