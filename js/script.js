@@ -2,4 +2,10 @@ const menuBtn = document.querySelector(".menu-btn");
 const navLinks = document.querySelector(".nav-links");
 menuBtn.addEventListener("click", function () {
   navLinks.classList.toggle("active");
+
+  if (navLinks.classList.contains("active")) {
+    menuBtn.textContent = "Close";
+  } else {
+    menuBtn.textContent = "Menu";
+  }
 });
