@@ -1,0 +1,76 @@
+/* ===== FARVER =====*/
+:root {
+  --text: #260e0e;
+  --bordeaux: #461315;
+  --wine: #7e2838;
+  --lightblue: #a7bedc;
+  --orange: #f78666;
+  --lightgreen: #e3e896;
+  --olive: #55410e;
+  --lightpink: #f4cdc4;
+  --streger: #cfc8c3;
+}
+
+/* ===== RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===== GENERELT ===== */
+
+body {
+  color: var(--text);
+  font-family: "Baskervville", serif;
+}
+
+h1,
+h2 {
+  font-family: "Anton", sans-serif;
+}
+
+/* ===== HEADER OG FOOTER ===== */
+header {
+  font-family: "Work Sans", sans-serif;
+  font-size: 14px;
+}
+
+.flex_between {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 24px;
+  list-style: none;
+}
+
+.nav-links a,
+.logo a {
+  color: var(--text);
+  text-decoration: none;
+}
+
+footer {
+  font-family: "Work Sans", sans-serif;
+  font-size: 14px;
+}
+
+.flex_center {
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+  gap: 24px;
+}
+
+.flex_center a {
+  color: var(--text);
+  text-decoration: none;
+}
+/* ===== FORSIDE ===== */
+/* ===== PROJECTS ===== */
+/* ===== ABOUT ME ===== */
