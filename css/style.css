@@ -42,6 +42,8 @@ h2 {
 header {
   font-family: "Work Sans", sans-serif;
   font-size: 14px;
+  position: relative;
+  z-index: 1;
 }
 
 .flex_between {
@@ -207,6 +209,11 @@ h1 {
 
   .nav-links {
     display: flex;
+  }
+
+  .current {
+    border-bottom: 1px solid var(--wine);
+    padding-bottom: 4px;
   }
 
   .grid_1-1 {
