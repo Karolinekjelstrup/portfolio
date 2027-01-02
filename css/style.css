@@ -20,9 +20,17 @@
 
 /* ===== GENERELT ===== */
 
+main {
+  margin-top: auto;
+  margin-bottom: auto;
+}
+
 body {
   color: var(--text);
   font-family: "Baskervville", serif;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
 }
 
 h1,
@@ -40,7 +48,7 @@ header {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 20px;
+  padding: 20px 16px;
 }
 
 .nav-links {
@@ -71,6 +79,7 @@ header {
 footer {
   font-family: "Work Sans", sans-serif;
   font-size: 14px;
+  margin-top: 0;
 }
 
 .flex_center {
@@ -99,6 +108,13 @@ footer {
 h1 {
   text-align: center;
   font-size: 72px;
+}
+
+.forside-title {
+  font-size: 24vw;
+  margin-top: 50px;
+  margin-bottom: 20px;
+  line-height: 1;
 }
 
 .grid_1-1 {
@@ -184,5 +200,34 @@ h1 {
   color: var(--bordeaux);
 }
 
+@media (width > 800px) {
+  .menu-btn {
+    display: none;
+  }
+
+  .nav-links {
+    display: flex;
+  }
+
+  .grid_1-1 {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  header,
+  main {
+    max-width: 155vh;
+    margin: 0 auto;
+    width: 100%;
+  }
+
+  .forside-title {
+    font-size: min(24vw, 40vh);
+    margin-top: 10px;
+  }
+
+  footer {
+    margin-top: auto;
+  }
+}
 /* ===== PROJECTS ===== */
 /* ===== ABOUT ME ===== */
