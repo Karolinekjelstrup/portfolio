@@ -72,5 +72,62 @@ footer {
   text-decoration: none;
 }
 /* ===== FORSIDE ===== */
+h1 {
+  text-align: center;
+  font-size: 72px;
+}
+
+.grid_1-1 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding: 0 16px;
+}
+
+.grid_1-1 a {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background-color: var(--lightblue);
+  text-decoration: none;
+}
+
+.web {
+  background-color: var(--bordeaux);
+}
+
+.web a {
+  background-color: var(--lightblue);
+  color: var(--bordeaux);
+}
+
+.ux {
+  background-color: var(--orange);
+}
+
+.ux a {
+  background-color: var(--wine);
+  color: var(--orange);
+}
+
+.ui {
+  background-color: var(--lightgreen);
+}
+
+.ui a {
+  background-color: var(--olive);
+  color: var(--lightgreen);
+}
+
+.content {
+  background-color: var(--lightpink);
+}
+
+.content a {
+  background-color: var(--bordeaux);
+  color: var(--lightpink);
+}
+
 /* ===== PROJECTS ===== */
 /* ===== ABOUT ME ===== */
